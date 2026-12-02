@@ -2,6 +2,8 @@
 
 Thank you for helping. These rules apply to every Open Kannada repository. A repository's own CONTRIBUTING.md or AGENTS.md adds its commands and checks.
 
+Everyone who takes part follows the [code of conduct](CODE_OF_CONDUCT.md).
+
 ## Report a bug
 
 Open an issue in the repository the bug belongs to. Include:

@@ -11,3 +11,8 @@ SPDX-License-Identifier = "CC-BY-4.0"
 path = "profile/images/**"
 SPDX-FileCopyrightText = "2026 Prasad Subrahmanya and Neha Prasad"
 SPDX-License-Identifier = "LicenseRef-AllRightsReserved"
+
+[[annotations]]
+path = "CODE_OF_CONDUCT.md"
+SPDX-FileCopyrightText = "Contributor Covenant contributors"
+SPDX-License-Identifier = "CC-BY-4.0"
