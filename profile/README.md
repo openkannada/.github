@@ -18,7 +18,7 @@ Years of Kannada documents were typed in old fonts that computers can't search o
 | [font-health-action](https://github.com/openkannada/font-health-action) | Kannada shaping tests for any font repository, as a GitHub Action | 2,146 shaping strings and Shaperglot on every commit |
 | [Spell check](https://openkannada.org/spell-check/) | A Kannada dictionary for the spell checkers in LibreOffice, Firefox and other programs, which understands word endings | Accepts 88.9% of held-out Kannada Wikipedia words |
 | [English to Kannada dictionary](https://openkannada.org/dictionary/) | Look up an English word and get Kannada meanings, with Baraha spellings for typing | 3,798 English word pages |
-| [OCR](https://openkannada.org/ocr/) | Reads old printed Kannada books with a Tesseract model fine-tuned for Kannada print | 6.0% characters wrong on old printed books, against 8.7% for stock Tesseract |
+| [OCR](https://openkannada.org/ocr/) | Reads old printed Kannada books with a Tesseract model fine-tuned for Kannada print | 5.8% characters wrong on old printed books, against 8.7% for stock Tesseract (v0.3.0) |
 | [OCR benchmark](https://github.com/openkannada/kannada-ocr-benchmark) | Compares Kannada OCR systems on modern print, pre-1950 print and degraded scans, with gold text from Kannada Wikisource | 6 systems run on the same pages, with 95% intervals |
 | [Speech check](https://github.com/openkannada/kannada-speech-check) | A test list and checker for how a speech engine pronounces Kannada | Used for our 5 Kannada fixes sent to eSpeak NG |
 | [Readiness scorecard](https://github.com/openkannada/kannada-readiness) | How much harder 12 everyday computer tasks are in Kannada than in English, measured each quarter | Each task scored from 0 to 100 |
